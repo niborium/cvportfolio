@@ -293,7 +293,6 @@ function Pok() {
             <span class="badge bg-secondary">React</span></h6>
             <span class="badge bg-secondary">TypeScript</span></h6>
             <span class="badge bg-secondary">JavaScript</span></h6>
-            <span class="badge bg-secondary">Blazor (WASM)</span></h6>
             <span class="badge bg-secondary">Tillståndshantering (Context, Redux & MobX)</span></h6>
             <span class="badge bg-secondary">HTML5, CSS3 & SASS/SCSS</span></h6>
             <span class="badge bg-secondary">React Bootstrap</span></h6>
@@ -305,7 +304,6 @@ function Pok() {
             <span class="badge bg-secondary">.NET</span></h6>
             <span class="badge bg-secondary">WEB API & REST</span></h6>
             <span class="badge bg-secondary">MVC</span></h6>
-            <span class="badge bg-secondary">Blazor Server</span></h6>
             <span class="badge bg-secondary">Razor</span></h6>
             <span class="badge bg-secondary">Dependency Injection (DI)</span></h6>
             <span class="badge bg-secondary">Entity Framework</span></h6>
