@@ -15,7 +15,7 @@ function Intro() {
     <p>Örebro</p>
     _________________________________________________________________________________________________<br>
     <p>Team lead & Systemutvecklare @ <a href="https://infobric.se/equipment-assets/sv/plattformar/infobric-machines/" style='text-decoration: none;'>Infobric Machines</a></p>
-    <p>Grundare & Systemutvecklare @ <a href="https://Thalorion.com" style='text-decoration: none;'>Thalorion.com</a></p>
+    <p>Grundare & Systemutvecklare @ <a href="https://cliffmill.com" style='text-decoration: none;'>Cliffmill.com</a></p>
     <p>Musikproducent & Låtskrivare @ <a href="https://soundcloud.com/niborium" style='text-decoration: none;'>Niborium</a></p>
     </div><br>
     <div class="inline-block">
@@ -78,9 +78,9 @@ function Arbetslivserfarenhet() {
     <embed src="resources/we.png" height="5%" width="5%">
         <div class="flex-Arblf">
     <div>
-    <span class="badge bg-secondary">Thalorion.com <br /> (Grundare & Systemutvecklare)</span></h3>
-        <u><br>2025 feb-nu <b style="color:green;"> (Aktiv)</b><br></u>
-            Thalorion - Healthcare LLMs - Byggd med React, Go som backend, MariaDB som databas, Auth + Paddle som betalning (subscription). Byggd på egna dedikerade servrar, hostat med Appwrite (Self-hosted BaaS).
+    <span class="badge bg-secondary">Cliffmill.com <br /> (Grundare & Systemutvecklare)</span></h3>
+        <u><br>2026 maj-nu <b style="color:green;"> (Aktiv)</b><br></u>
+        Systemutvecklare på Cliffmill - Utvecklar spel. Go, Ebitengine, Tetra3D (3D-motor) för klient och server med Go, Fiber, WebSockets (realtidskommunikation), Redis och SQLite.
         <br><br>
     </div>
     </div>
