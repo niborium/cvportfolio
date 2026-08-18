@@ -80,7 +80,7 @@ function Arbetslivserfarenhet() {
     <div>
     <span class="badge bg-secondary">Cliffmill.com <br /> (Grundare & Systemutvecklare)</span></h3>
         <u><br>2026 maj-nu <b style="color:green;"> (Aktiv)</b><br></u>
-        Systemutvecklare på Cliffmill - Utvecklar spel. Go, Ebitengine, Tetra3D (3D-motor) för klient och server med Go, Fiber, WebSockets (realtidskommunikation), Redis och SQLite.
+        Systemutvecklare på Cliffmill - Utvecklar 3D MOBA spel. Go, Ebitengine, Tetra3D (3D-motor) för klient och server med Go, Fiber, WebSockets (realtidskommunikation) och SQLite.
         <br><br>
     </div>
     </div>
