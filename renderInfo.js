@@ -80,7 +80,7 @@ function Arbetslivserfarenhet() {
     <div>
     <span class="badge bg-secondary">Frostnatt.com <br /> (Grundare & Systemutvecklare)</span></h3>
         <u><br>2026 maj-nu <b style="color:green;"> (Aktiv)</b><br></u>
-        Systemutvecklare på Frostnatt - Utvecklar webbtjänster och datorspel.
+        Systemutvecklare på Frostnatt - Utvecklar webbtjänster och datorspel. Arbetar med Go, Fiber, WebSockets (Real-time communication). 
         <br><br>
     </div>
     </div>
