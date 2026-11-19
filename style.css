@@ -181,3 +181,118 @@ p {
     flex: 0 0 350px;
   }
 }
+
+.export-bar {
+  text-align: right;
+  padding: 10px 16px 0;
+}
+.export-hint {
+  font-size: 75%;
+  color: #666;
+  margin-top: 4px;
+}
+
+/* Utskrift / PDF-export */
+@media print {
+  @page {
+    size: A4;
+    margin: 15mm 12mm;
+  }
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .export-bar,
+  #Intro .btn,
+  footer {
+    display: none !important;
+  }
+  body {
+    font-size: 10pt;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-size: 18pt;
+    margin: 6pt 0;
+  }
+  p {
+    font-size: 11pt;
+    margin: 4pt 0;
+  }
+  img {
+    max-width: 120px;
+    height: auto;
+    box-shadow: none;
+  }
+  .content {
+    display: block !important;
+    padding: 0;
+  }
+  /* Sektionsknapparna blir rubriker i PDF:en */
+  .minimera {
+    /* Knappar är inline som standard och då ignoreras sidbrytningar */
+    display: block;
+    width: 100% !important;
+    background-color: #333 !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 6px !important;
+    padding: 6pt;
+    font-size: 13pt;
+    font-weight: bold;
+    margin-top: 0;
+    break-before: page;
+    page-break-before: always;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+  .flex-about,
+  .flex-about-ovrigt,
+  .flex-Arblf,
+  .flex-Utb,
+  .flex-Cou,
+  .flex-Port {
+    flex-wrap: wrap;
+    flex-direction: row !important;
+  }
+  .flex-about > div,
+  .flex-about-ovrigt > div,
+  .flex-Arblf > div,
+  .flex-Utb > div,
+  .flex-Cou > div,
+  .flex-Port > div {
+    flex: 1 1 45% !important;
+    font-size: 10pt;
+    margin: 4pt;
+    padding: 8pt;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  /* Portfolio-rutorna är för höga för en sida och måste få delas,
+     annars hamnar rubriken ensam på en sida */
+  .flex-Port > div {
+    break-inside: auto;
+    page-break-inside: auto;
+  }
+  .badge,
+  .githubrepo {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  embed {
+    width: 28px;
+    height: 28px;
+  }
+  /* Länkar förblir klickbara i "Spara som PDF" – markera dem tydligt */
+  a[href] {
+    color: #0a58ca !important;
+    text-decoration: underline !important;
+  }
+  a[href] img {
+    box-shadow: none;
+  }
+}

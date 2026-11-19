@@ -80,9 +80,81 @@ function calcmyAge() {
   ageElement.innerHTML = myAge + ' år';
 }
 
+//Exportera hela CV:t som PDF (renderar alla sektioner och öppnar utskriftsdialogen)
+const exportBtn = document.getElementById('exportBtn');
+const sections = [
+  [ommigBtn, ommigstartDiv],
+  [portBtn, portstartDiv],
+  [arblfBtn, arblfstartDiv],
+  [utbBtn, utbstartDiv],
+  [couBtn, coustartDiv],
+  [akaBtn, akastartDiv],
+];
+
+exportBtn.addEventListener('click', async () => {
+  exportBtn.disabled = true;
+  const prevText = exportBtn.textContent;
+  exportBtn.textContent = 'Förbereder PDF...';
+
+  //Spara nuvarande läge så att sidan kan återställas efter utskrift
+  const prevState = sections.map(([btn, div]) => ({
+    btn,
+    div,
+    active: btn.classList.contains('active'),
+    display: div.style.display,
+  }));
+
+  renderInfo.Ommig();
+  calcmyAge();
+  renderInfo.Arbetslivserfarenhet();
+  renderInfo.Utbildning();
+  renderInfo.Cou();
+  renderInfo.Pok();
+  renderInfo.Aka();
+  await getgithubRepos();
+
+  sections.forEach(([btn, div]) => {
+    btn.classList.add('active');
+    div.style.display = 'block';
+  });
+
+  await waitForImages();
+
+  const prevTitle = document.title;
+  document.title = 'Robin Karlsson - CV';
+
+  const restore = () => {
+    document.title = prevTitle;
+    prevState.forEach(({ btn, div, active, display }) => {
+      btn.classList.toggle('active', active);
+      div.style.display = display;
+    });
+    exportBtn.disabled = false;
+    exportBtn.textContent = prevText;
+    window.removeEventListener('afterprint', restore);
+  };
+  window.addEventListener('afterprint', restore);
+
+  window.print();
+});
+
+//Vänta tills alla bilder har laddats så att de kommer med i PDF:en
+function waitForImages() {
+  const pending = Array.from(document.images)
+    .filter((img) => !img.complete)
+    .map(
+      (img) =>
+        new Promise((resolve) => {
+          img.addEventListener('load', resolve, { once: true });
+          img.addEventListener('error', resolve, { once: true });
+        })
+    );
+  return Promise.all(pending);
+}
+
 //Läsa in repos via Github API
 function getgithubRepos() {
-  fetch('https://api.github.com/users/niborium/repos')
+  return fetch('https://api.github.com/users/niborium/repos')
     .then(function (response) {
       if (response.status !== 200) {
         console.log(
@@ -90,7 +162,7 @@ function getgithubRepos() {
         );
         return;
       }
-      response.json().then(function (data) {
+      return response.json().then(function (data) {
         var githubrepos = document.getElementById('githubrepos');
         for (i = 0; i < data.length; i++) {
           githubrepos.insertAdjacentHTML(
