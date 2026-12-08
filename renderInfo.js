@@ -15,7 +15,7 @@ function Intro() {
     <p>Örebro</p>
     _________________________________________________________________________________________________<br>
     <p>Team lead & Systemutvecklare @ <a href="https://infobric.se/equipment-assets/sv/plattformar/infobric-machines/" style='text-decoration: none;'>Infobric Machines</a></p>
-    <p>Grundare & Systemutvecklare @ <a href="https://pennybridgelabs.com" style='text-decoration: none;'>PennyBridge Labs</a></p>
+    <p>Grundare & Systemutvecklare @ <a href="https://pennybridgelabs.com" style='text-decoration: none;'>Pennybridge Labs</a></p>
     <p>Musikproducent & Låtskrivare @ <a href="https://soundcloud.com/niborium" style='text-decoration: none;'>Niborium</a></p>
     </div><br>
     <div class="inline-block">
@@ -80,7 +80,7 @@ function Arbetslivserfarenhet() {
     <div>
     <span class="badge bg-secondary">Pennybridgelabs.com <br /> (Grundare & Systemutvecklare)</span></h3>
         <u><br>2026 maj-nu <b style="color:green;"> (Aktiv)</b><br></u>
-        Systemutvecklare på PennyBridge Labs - Utvecklar webbtjänster och datorspel. Arbetar med Go, Fiber, WebSockets (Real-time communication). 
+        Systemutvecklare på Pennybridge Labs - Utvecklar webbtjänster och datorspel. Arbetar med Go, Fiber, WebSockets (Real-time communication). 
         <br><br>
     </div>
     </div>
