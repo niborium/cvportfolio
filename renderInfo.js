@@ -353,8 +353,9 @@ function Pok() {
             <span class="badge bg-secondary">Vite</span></h6>
             <span class="badge bg-secondary">Webpack / Babel / Parcel</span></h6>
             <span class="badge bg-secondary">Selenium (Automated gui tests + scrapers and bots)</span></h6>
+            <span class="badge bg-secondary">Playwright (Automated gui tests)</span></h6>
             <span class="badge bg-secondary">Unified Modeling Language (UML)</span></h6>
-            <span class="badge bg-secondary">Kestrel</span></h6>
+            <span class="badge bg-secondary">IIS & Kestrel</span></h6>
             <span class="badge bg-secondary">Linux</span></h6>
             <span class="badge bg-secondary">Apache & Nginx</span></h6>
             <span class="badge bg-secondary">Stripe</span></h6>
