@@ -55,7 +55,6 @@ function Ommig() {
         Öppen för förslag/erbjudanden inom närområdet: Örebro med omnejd (inkl hybrid) alternativt arbetsgivare som erbjuder distans.<br><br>
         Om ni ser min profil som intressant och en tjänst som kan passa min profil så hör gärna av er till mig via kontaktvägarna ovan för eventuella erbjudanden.
         <br><br>
-        OBS! Är ej intresserad av intjänandemodell/pottmodell (konsultbolag), fast lön ska det vara.
         </div>
     </div>
 
